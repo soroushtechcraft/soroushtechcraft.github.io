@@ -1,62 +1,54 @@
-# SoroushTechCraft — Personal Brand & Academy
+# SoroushTechCraft — Personal Website & Academy
 
-**Live website:** https://soroushtechcraft.github.io/  
-**نسخه فارسی:** [README.md](README.md)
+**Website:** https://soroushtechcraft.github.io/  
+**فارسی:** [README.md](README.md)
 
-SoroushTechCraft is Soroush Soleimani's independent space for professional introduction, software portfolio, learning documentation and progressively published educational material.
+SoroushTechCraft is Soroush Soleimani's personal website for presenting professional experience, software projects, technical skills and educational work.
 
-## Positioning
+## Main areas
 
-- Software engineering and Python development
-- Artificial intelligence and machine-learning foundations
-- Cognitive science and its relationship with computational systems
-- Mathematical foundations, data analysis and scientific learning
+- Software development: front-end, back-end, full-stack, Python and WordPress
+- Information technology: computer systems, networking, monitoring, support, servers and virtualization
+- Databases: MySQL, MariaDB and NoSQL
+- Artificial intelligence and related cognitive-science interests
+- UI/UX, graphic design and 3D design tools
+- Technical education in programming, web design, SEO, databases, networking, ICDL and specialist software
 
-## Website architecture
+## Website sections
 
-- Static multi-page website hosted on GitHub Pages
-- Plain HTML, CSS and JavaScript; no build step required
+- Profile and professional experience
+- Skills and software tools
+- Teaching experience and training institutes
+- Open-source projects
+- AI and cognitive-science study interests
+- Academy and learning topics
+- Knowledge hub, resources and contact
+
+## Technical details
+
+- Static website built with HTML, CSS and JavaScript
+- Hosted on GitHub Pages
 - Persian and English language support with RTL/LTR layouts
-- Dark/light themes and responsive navigation
-- Vazirmatn typography for Persian content
-- Core SEO metadata, sitemap and custom 404 page
+- Responsive design with dark and light themes
+- Vazirmatn font for Persian text
+- Basic SEO metadata, sitemap and a custom 404 page
 
-## Sections
+## Run locally
 
-Home, About, Journey, Expertise, Projects, Research, Academy, Knowledge Hub, Resources and Contact.
+    python -m http.server 8000
 
-## Project status and accuracy
-
-Project descriptions are based on public repository documentation. Active development, MVP and early foundations are distinguished. Roadmap features are not presented as implemented functionality. Research interests are not presented as completed publications or findings.
-
-Academy materials are published progressively. Until reviewed lessons and exercises are released, displayed curricula are learning roadmaps.
-
-## Local preview
-
-Run from the repository root:
-
-```bash
-python -m http.server 8000
-```
-
-Open http://localhost:8000/.
+Open `http://localhost:8000/` in your browser.
 
 ## Validation
 
-```bash
-python scripts/check_site.py
-```
+    python scripts/check_site.py
 
-The script checks HTML metadata, local links, anchors and sitemap targets.
-
-## Deployment
-
-GitHub Pages publishes the repository root from the `main` branch. Pull requests are checked by GitHub Actions.
+The script checks HTML pages, internal links and sitemap destinations.
 
 ## Links
 
 - GitHub: https://github.com/soroushtechcraft
 - LinkedIn: https://www.linkedin.com/in/soroushsoleimani/
-- Separate WordPress site: https://soroushtechcraft.ir/
+- Separate WordPress website: https://soroushtechcraft.ir/
 
 © Soroush Soleimani — SoroushTechCraft
