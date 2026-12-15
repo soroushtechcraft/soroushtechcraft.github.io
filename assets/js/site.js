@@ -228,4 +228,23 @@ themeBtn?.addEventListener("click",()=>{d.dataset.theme=d.dataset.theme==="dark"
 menuBtn?.addEventListener("click",()=>nav?.classList.toggle("open"));
 nav?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>nav.classList.remove("open")));
 document.querySelectorAll("[data-current-year]").forEach(e=>e.textContent=new Date().getFullYear());
+
+/* Homepage motion: reveal on scroll and subtle pointer lighting */
+if(document.body.classList.contains("home-page")){
+ const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const glow=document.querySelector(".pointer-glow");
+ if(!reduce&&glow&&window.matchMedia("(pointer:fine)").matches){
+  window.addEventListener("pointermove",e=>{glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px";glow.style.opacity=".9"},{passive:true});
+  document.addEventListener("pointerleave",()=>glow.style.opacity="0");
+ }
+ if("IntersectionObserver" in window){
+  const targets=document.querySelectorAll(".section .wrap > *, .expertise-card, .project-card, .experience-item, .teaching-card");
+  document.documentElement.classList.add("reveal-ready");
+  const io=new IntersectionObserver(entries=>entries.forEach(entry=>{
+   if(entry.isIntersecting){entry.target.classList.add("reveal","is-visible");io.unobserve(entry.target);}
+  }),{threshold:.12,rootMargin:"0px 0px -35px 0px"});
+  targets.forEach(el=>io.observe(el));
+ }
+}
+
 })();
