@@ -128,7 +128,15 @@ const translations={
 "How should intelligent systems communicate with and support people?":"سیستم‌های هوشمند چگونه باید با انسان ارتباط برقرار کنند و از او پشتیبانی کنند؟",
 "No publications or completed research projects are listed here yet. This section will be updated when verifiable work is ready to share.":"در حال حاضر مقاله یا پروژه پژوهشی تکمیل‌شده‌ای در این بخش فهرست نشده است. پس از آماده‌شدن کار قابل راستی‌آزمایی، این بخش به‌روزرسانی خواهد شد.",
 "LEARNING IN PUBLIC":"یادگیری در فضای عمومی","PRACTICE & DEVELOPMENT":"فعالیت و توسعه","QUESTIONS IN PROGRESS":"پرسش‌های در حال پیگیری","THE PERSON BEHIND SOROUSHTECHCRAFT":"فردی که SoroushTechCraft را شکل می‌دهد",
-"Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"ساخته‌شده با کنجکاوی، شواهد و توجه به جزئیات."
+"Local-first password vault CLI with Argon2id, AES-256-GCM, encrypted backup/restore, TOTP and tests.":"خزانه گذرواژه محلی و خط فرمان با Argon2id، رمزنگاری AES-256-GCM، پشتیبان‌گیری و بازیابی رمزنگاری‌شده، TOTP و آزمون‌های خودکار.",
+"Telegram moderation bot with polling, permission-checked commands, SQLite, warnings, audit events and basic flood detection.":"ربات مدیریت و نظارت گروه تلگرام با polling، فرمان‌های دارای کنترل دسترسی، SQLite، اخطار، ثبت رویدادهای ممیزی و تشخیص پایه‌ای ارسال انبوه پیام.",
+"Advanced Python exercises with problem statements, reference implementations and tests.":"تمرین‌های پیشرفته پایتون همراه با صورت مسئله، پیاده‌سازی مرجع و آزمون.",
+"Telegram bot foundation with URL validation, size-limited extraction, tests and temporary-file cleanup.":"زیرساخت ربات تلگرام با اعتبارسنجی نشانی، استخراج محدودشده از نظر حجم، آزمون و پاک‌سازی فایل‌های موقت.",
+"01 / BUILD":"۰۱ / ساختن","02 / REASON":"۰۲ / استدلال","03 / LEARN":"۰۳ / یادگیری","04 / SHARE":"۰۴ / اشتراک‌گذاری",
+"Python Documentation":"مستندات پایتون","GitHub Docs":"مستندات گیت‌هاب","MDN Web Docs":"مستندات MDN","NumPy":"NumPy","scikit-learn":"scikit-learn","PyTorch":"PyTorch","Crossref":"Crossref","DOAJ":"DOAJ","arXiv":"arXiv",
+"Built with curiosity, evidence and respect for details.":"ساخته‌شده با کنجکاوی، شواهد و توجه به جزئیات.",
+"Explore public repositories, source code, issues and project documentation.":"مخازن عمومی، کد منبع، مسائل ثبت‌شده و مستندات پروژه‌ها را ببینید.",
+"Professional profile and networking.":"نمایه حرفه‌ای و ارتباطات کاری.","Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"ساخته‌شده با کنجکاوی، شواهد و توجه به جزئیات."
 };
 const titleFa={
 "Soroush Soleimani | SoroushTechCraft":"سروش سلیمانی | SoroushTechCraft",
