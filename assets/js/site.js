@@ -156,7 +156,12 @@ const titleFa={
 "Knowledge Hub | SoroushTechCraft":"دانش‌نامه | SoroushTechCraft",
 "Learning Resources | SoroushTechCraft":"منابع یادگیری | SoroushTechCraft",
 "Contact | SoroushTechCraft":"ارتباط | SoroushTechCraft",
-"Page not found | SoroushTechCraft":"صفحه پیدا نشد | SoroushTechCraft"
+"Page not found | SoroushTechCraft":"صفحه پیدا نشد | SoroushTechCraft",
+"About Soroush Soleimani | SoroushTechCraft":"درباره سروش سلیمانی | SoroushTechCraft",
+"Professional Experience & Teaching | SoroushTechCraft":"سوابق حرفه‌ای و آموزشی | SoroushTechCraft",
+"Skills & Areas of Expertise | SoroushTechCraft":"مهارت‌ها و حوزه‌های تخصصی | SoroushTechCraft",
+"SoroushTechCraft Academy | Technology Education":"آکادمی SoroushTechCraft | آموزش فناوری",
+"Research & Study Interests | SoroushTechCraft":"مطالعات و پژوهش | SoroushTechCraft"
 };
 const descriptions={
 "A professional introduction to Soroush Soleimani, founder of SoroushTechCraft.":"معرفی حرفه‌ای سروش سلیمانی، بنیان‌گذار SoroushTechCraft.",
@@ -175,7 +180,13 @@ const descriptions={
 "A growing knowledge hub for technical notes, learning explanations and research reading notes.":"دانش‌نامه‌ای در حال توسعه برای یادداشت‌های فنی، توضیحات آموزشی و یادداشت‌های مطالعات پژوهشی.",
 "A curated starting point for official technical documentation and scientific learning resources.":"مجموعه‌ای گزینش‌شده از مستندات رسمی فنی و منابع یادگیری علمی.",
 "Connect with Soroush Soleimani through GitHub and LinkedIn for engineering, open-source and research conversations.":"از طریق گیت‌هاب و لینکدین برای گفت‌وگوهای مهندسی، متن‌باز و پژوهشی با سروش سلیمانی در ارتباط باشید.",
-"The requested SoroushTechCraft page could not be found.":"صفحه درخواستی SoroushTechCraft پیدا نشد."
+"The requested SoroushTechCraft page could not be found.":"صفحه درخواستی SoroushTechCraft پیدا نشد.",
+"Soroush Soleimani — software engineering, IT, artificial intelligence, design and technical education.":"سروش سلیمانی؛ مهندسی نرم‌افزار، فناوری اطلاعات، هوش مصنوعی، طراحی و آموزش.",
+"Professional experience in IT, software development, management, networking, design and teaching.":"سوابق فعالیت در فناوری اطلاعات، توسعه نرم‌افزار، مدیریت، شبکه، طراحی و تدریس سروش سلیمانی.",
+"Technical, management, software, design and language skills of Soroush Soleimani.":"مهارت‌های فنی، مدیریتی، نرم‌افزاری، طراحی و زبان‌های خارجی سروش سلیمانی.",
+"SoroushTechCraft Academy — programming, web development, databases, networking, servers, virtualization and digital tools.":"آکادمی SoroushTechCraft؛ آموزش برنامه‌نویسی، توسعه وب، پایگاه داده، شبکه، سرور، مجازی‌سازی و ابزارهای دیجیتال.",
+"Soroush Soleimani's study interests in artificial intelligence, machine learning and cognitive science.":"حوزه‌های مطالعاتی سروش سلیمانی در هوش مصنوعی، یادگیری ماشین و علوم شناختی.",
+"Technical notes on programming, web development, databases, networking and artificial intelligence.":"یادداشت‌ها و مطالب فنی در برنامه‌نویسی، وب، پایگاه داده، شبکه و هوش مصنوعی."
 };
 function translateTextNodes(v){
  const walker=document.createTreeWalker(document.body,NodeFilter.SHOW_TEXT);
