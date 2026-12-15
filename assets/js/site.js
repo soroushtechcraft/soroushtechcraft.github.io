@@ -139,6 +139,7 @@ const translations={
 "Professional profile and networking.":"نمایه حرفه‌ای و ارتباطات کاری.","Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"ساخته‌شده با کنجکاوی، شواهد و توجه به جزئیات."
 };
 const titleFa={
+"Soroush Soleimani | Software Engineer, AI & Technology":"سروش سلیمانی | مهندسی نرم‌افزار، هوش مصنوعی و فناوری",
 "Soroush Soleimani | SoroushTechCraft":"سروش سلیمانی | SoroushTechCraft",
 "About Soroush | SoroushTechCraft":"درباره سروش | SoroushTechCraft",
 "My Journey | SoroushTechCraft":"مسیر من | SoroushTechCraft",
@@ -164,6 +165,7 @@ const titleFa={
 "Research & Study Interests | SoroushTechCraft":"مطالعات و پژوهش | SoroushTechCraft"
 };
 const descriptions={
+"Soroush Soleimani — software engineer and IT professional working across full-stack development, AI, infrastructure, design and technical education.":"سروش سلیمانی؛ مهندس نرم‌افزار و فعال حوزه فناوری اطلاعات با زمینه فعالیت در توسعه Full-Stack، هوش مصنوعی، زیرساخت، طراحی و آموزش تخصصی فناوری.",
 "A professional introduction to Soroush Soleimani, founder of SoroushTechCraft.":"معرفی حرفه‌ای سروش سلیمانی، بنیان‌گذار SoroushTechCraft.",
 "A transparent thematic overview of the learning and building direction behind SoroushTechCraft.":"نمایی شفاف و موضوعی از مسیر یادگیری و توسعه در SoroushTechCraft.",
 "An evidence-conscious overview of Soroush Soleimani's technical practice and developing areas of study.":"مروری مبتنی بر شواهد بر فعالیت‌های فنی و حوزه‌های مطالعاتی در حال توسعه سروش سلیمانی.",
