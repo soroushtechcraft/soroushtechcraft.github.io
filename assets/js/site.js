@@ -236,7 +236,7 @@ if(document.body.classList.contains("home-page")){
  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
  const globe=document.querySelector("[data-earth-globe] .globe-sphere");
  if(globe&&!reduce&&window.matchMedia("(pointer:fine)").matches){
-  let raf=0,lastX=0,lastY=0,tiltX=0,tiltY=0,targetX=0,targetY=0,spinX=0,spinY=0,lastTime=0,inside=false;
+  let raf=0,lastX=0,lastY=0,lastDX=0,lastDY=0,tiltX=0,tiltY=0,targetX=0,targetY=0,spinX=0,spinY=0,lastTime=0,inside=false;
   const render=now=>{
    const dt=Math.min((now-lastTime)/1000||0,0.032);lastTime=now;
    const ease=1-Math.exp(-dt*8);
@@ -253,17 +253,19 @@ if(document.body.classList.contains("home-page")){
   surface.addEventListener("pointermove",e=>{
    const r=surface.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
    const dx=e.clientX-lastX,dy=e.clientY-lastY;
-   if(lastX||lastY){targetY=Math.max(-20,Math.min(20,nx*34));targetX=Math.max(-18,Math.min(18,-ny*30));}
+   if(lastX||lastY){lastDX=dx;lastDY=dy;targetY=Math.max(-20,Math.min(20,nx*34));targetX=Math.max(-18,Math.min(18,-ny*30));}
    lastX=e.clientX;lastY=e.clientY;
    if(inside){surface.dataset.pointerDirection=dx||dy?"moving":"";start();}
   });
   surface.addEventListener("pointerleave",()=>{
    inside=false;targetX=targetY=0;
    /* On exit, carry the globe in the opposite direction of the last pointer motion. */
-   const direction=surface.dataset.pointerDirection;
-   if(direction){spinY=Math.max(-1100,Math.min(1100,-(lastX?1:0)*720));spinX=Math.max(-520,Math.min(520,360));}
+   if(surface.dataset.pointerDirection){
+    spinY=Math.max(-1100,Math.min(1100,-lastDX*12));
+    spinX=Math.max(-520,Math.min(520,-lastDY*8));
+   }
    surface.dataset.pointerDirection="";
-   lastX=lastY=0;start();
+   lastX=lastY=lastDX=lastDY=0;start();
   });
  }
 
