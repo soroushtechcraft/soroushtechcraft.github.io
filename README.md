@@ -1,46 +1,62 @@
-# SoroushTechCraft — Personal Brand & Academy
+# SoroushTechCraft — برند شخصی و آکادمی
 
-Live: https://soroushtechcraft.github.io/
+**وب‌سایت:** https://soroushtechcraft.github.io/  
+**نسخه انگلیسی:** [README.en.md](README.en.md)
 
-A bilingual English/Persian personal technology brand and learning platform for Soroush Soleimani.
+SoroushTechCraft فضای مستقل سروش سلیمانی برای معرفی حرفه‌ای، نمایش پروژه‌های نرم‌افزاری، ثبت مسیر یادگیری و انتشار تدریجی محتوای آموزشی است.
 
-## Positioning
-Software Engineering · Artificial Intelligence · Cognitive Science
+## جایگاه و حوزه‌های تمرکز
 
-The site combines a professional profile, engineering portfolio, transparent research-learning direction and structured Academy pathways.
+- مهندسی نرم‌افزار و توسعه با Python
+- هوش مصنوعی و مبانی یادگیری ماشین
+- علوم شناختی و ارتباط آن با سیستم‌های محاسباتی
+- مبانی ریاضی، تحلیل داده و روش مطالعه علمی
 
-## Architecture
-- Static multi-page website hosted by GitHub Pages.
-- HTML pages with shared CSS and vanilla JavaScript.
-- English/Persian language toggle with RTL/LTR support.
-- Dark/light theme toggle and responsive navigation.
-- No build step, framework dependency or server-side code.
-- Academy materials are published progressively; roadmap items are labelled.
+## معماری وب‌سایت
 
-## Sections
-Home, About, Journey, Expertise, Projects, Research, Academy, Knowledge Hub, Resources and Contact.
+- وب‌سایت ایستا و چندصفحه‌ای مبتنی بر GitHub Pages
+- HTML، CSS و JavaScript خالص؛ بدون نیاز به فرایند build
+- پشتیبانی دوزبانه فارسی و انگلیسی با چینش RTL/LTR
+- پوسته تاریک و روشن و منوی واکنش‌گرا
+- فونت Vazirmatn برای نمایش فارسی
+- فراداده‌های پایه SEO، نقشه سایت و صفحه 404 اختصاصی
 
-## Project status policy
-Descriptions are based on public repository documentation. Status labels distinguish active development, MVP and early foundation. Roadmap features are not presented as implemented; research interests are not presented as completed publications.
+## بخش‌های وب‌سایت
 
-## Local preview
+خانه، درباره من، مسیر من، حوزه‌های تخصصی، پروژه‌ها، پژوهش، آکادمی، دانش‌نامه، منابع و ارتباط.
+
+## وضعیت پروژه‌ها و صداقت در معرفی
+
+توضیحات پروژه‌ها بر اساس مستندات عمومی مخازن نوشته می‌شوند. وضعیت توسعه فعال، نسخه اولیه (MVP) و زیرساخت آزمایشی از یکدیگر تفکیک شده‌اند. قابلیت‌های موجود در نقشه راه به‌عنوان امکانات پیاده‌سازی‌شده معرفی نمی‌شوند. علایق پژوهشی نیز با مقاله یا نتیجه پژوهشی تکمیل‌شده یکسان نیستند.
+
+محتوای آموزشی آکادمی به‌صورت تدریجی منتشر می‌شود؛ سرفصل‌های نمایش‌داده‌شده تا زمان انتشار درس و تمرین بازبینی‌شده، برنامه آموزشی محسوب می‌شوند.
+
+## اجرای محلی
+
+در ریشه مخزن اجرا کنید:
+
 ```bash
 python -m http.server 8000
 ```
-Open http://localhost:8000/.
 
-## Validation
+سپس نشانی http://localhost:8000/ را باز کنید.
+
+## اعتبارسنجی
+
 ```bash
 python scripts/check_site.py
 ```
-Checks HTML metadata, local links, anchors and sitemap targets.
 
-## Deployment
-GitHub Pages publishes the repository root from the main branch. Changes are checked on pull requests before merging.
+این اسکریپت فراداده HTML، پیوندهای داخلی، شناسه‌های لنگر و مقصدهای sitemap را بررسی می‌کند.
 
-## Links
+## انتشار
+
+GitHub Pages محتوای ریشه مخزن را از شاخه `main` منتشر می‌کند. تغییرات در Pull Request با گردش‌کار GitHub Actions بررسی می‌شوند.
+
+## پیوندها
+
 - GitHub: https://github.com/soroushtechcraft
 - LinkedIn: https://www.linkedin.com/in/soroushsoleimani/
-- Separate WordPress site: https://soroushtechcraft.ir/
+- وب‌سایت وردپرسی مستقل: https://soroushtechcraft.ir/
 
 © Soroush Soleimani — SoroushTechCraft

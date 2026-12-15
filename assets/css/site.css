@@ -9,3 +9,24 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr;gap:10px;padding-top:60px}.hero-art{min-height:300px}.four{grid-template-columns:repeat(2,minmax(0,1fr))}.three{grid-template-columns:repeat(2,minmax(0,1fr))}.contactbox{display:block}.section{padding:62px 0}}
 @media(max-width:680px){.wrap{width:calc(100% - 30px)}.nav{height:65px}.navlinks{display:none;position:absolute;top:65px;left:15px;right:15px;padding:18px;background:var(--panel);border:1px solid var(--line);border-radius:13px;flex-direction:column;align-items:stretch;gap:14px}.navlinks.open{display:flex}.menu{display:inline-block}.brand{font-size:12px}.brand small{font-size:8px}.hero{padding:50px 0 45px;min-height:0}.hero h1{font-size:clamp(40px,12vw,58px)}.lead{font-size:15px}.hero-art{min-height:260px}.orb{width:255px}.orb-core{width:110px;height:110px;font-size:38px}.section-head{display:block}.section-intro{margin-top:12px}.two,.three,.four{grid-template-columns:1fr}.page-hero{padding:50px 0 30px}.page-hero h1{font-size:40px}.contactbox{padding:23px}.footrow{align-items:flex-start;flex-direction:column}.lesson{align-items:flex-start;flex-direction:column}}
 @media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;transition:none!important}}
+
+/* Persian localization and RTL refinements */
+[dir=rtl] body{font-family:"Vazirmatn","DM Sans",sans-serif}
+[dir=rtl] .nav,[dir=rtl] .navlinks,[dir=rtl] .navtools,[dir=rtl] .actions,[dir=rtl] .card-foot,[dir=rtl] .footrow{direction:rtl}
+[dir=rtl] .brand{letter-spacing:0}
+[dir=rtl] .brand small{letter-spacing:0;font-family:"Vazirmatn",sans-serif}
+[dir=rtl] .eyebrow,.status,.textlink,.pill,.breadcrumbs,.footer{letter-spacing:0}
+[dir=rtl] .status{font-family:"Vazirmatn","DM Sans",sans-serif;font-size:11px}
+[dir=rtl] .textlink{font-family:"Vazirmatn","DM Sans",sans-serif;font-size:12px}
+[dir=rtl] .pill{font-family:"Vazirmatn","DM Sans",sans-serif;font-size:11px}
+[dir=rtl] .breadcrumbs{font-family:"Vazirmatn","DM Sans",sans-serif}
+[dir=rtl] .footer{font-family:"Vazirmatn","DM Sans",sans-serif}
+[dir=rtl] .navlinks{font-size:13px}
+[dir=rtl] .timeline{border-left:0;border-right:1px solid var(--line);margin:20px 8px 0 0}
+[dir=rtl] .timeline-item{padding:0 28px 28px 0}
+[dir=rtl] .timeline-item:before{left:auto;right:-5px}
+[dir=rtl] .list{padding-left:0;padding-right:22px}
+[dir=rtl] .lesson{direction:rtl}
+[dir=rtl] .lesson span{font-family:"Vazirmatn","DM Sans",sans-serif}
+[dir=rtl] .orbit-label{font-family:"DM Mono","Vazirmatn",sans-serif;direction:ltr}
+[dir=rtl] .brandmark,.card-icon,.orb-core{direction:ltr}
