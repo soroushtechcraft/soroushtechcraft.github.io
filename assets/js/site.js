@@ -218,7 +218,7 @@ function translateTextNodes(v){
 function lang(v){
  if(!["en","fa","ru"].includes(v))v="fa";
  d.lang=v;d.dir=v==="fa"?"rtl":"ltr";
- document.querySelectorAll("[data-en][data-fa]").forEach(e=>e.innerHTML=v==="fa"?e.dataset.fa:e.dataset.en);
+ document.querySelectorAll("[data-en][data-fa]").forEach(e=>e.innerHTML=v==="fa"?e.dataset.fa:(v==="ru"?(e.dataset.ru||e.dataset.en):e.dataset.en));
  translateTextNodes(v==="fa"?"fa":"en");
  if(langBtn)langBtn.textContent=v==="fa"?"EN / فارسی":v==="ru"?"RU / Русский":"فارسی / EN";
  try{localStorage.setItem("stc-lang",v)}catch(e){}
@@ -229,7 +229,8 @@ const requested=params.get("lang");
 let l="fa";try{l=localStorage.getItem("stc-lang")||"fa"}catch(e){}
 if(["fa","en","ru"].includes(requested))l=requested;
 if(gateway){
- if(["fa","en","ru"].includes(requested)){gateway.remove();}
+ let saved="";try{saved=localStorage.getItem("stc-lang")||""}catch(e){}
+ if(["fa","en","ru"].includes(requested)||saved){gateway.remove();}
  else{gateway.hidden=false;document.body.classList.add("gateway-active");}
 }
 lang(l);
