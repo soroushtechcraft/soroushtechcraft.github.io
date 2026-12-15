@@ -127,8 +127,7 @@ const translations={
 "What can computational models explain about reasoning and decisions?":"مدل‌های محاسباتی چه جنبه‌هایی از استدلال و تصمیم‌گیری را توضیح می‌دهند؟",
 "How should intelligent systems communicate with and support people?":"سیستم‌های هوشمند چگونه باید با انسان ارتباط برقرار کنند و از او پشتیبانی کنند؟",
 "No publications or completed research projects are listed here yet. This section will be updated when verifiable work is ready to share.":"در حال حاضر مقاله یا پروژه پژوهشی تکمیل‌شده‌ای در این بخش فهرست نشده است. پس از آماده‌شدن کار قابل راستی‌آزمایی، این بخش به‌روزرسانی خواهد شد.",
-"LEARNING IN PUBLIC":"یادگیری در فضای عمومی","PRACTICE & DEVELOPMENT":"فعالیت و توسعه","QUESTIONS IN PROGRESS":"پرسش‌های در حال پیگیری","THE PERSON BEHIND SOROUSHTECHCRAFT":"فردی که SoroushTechCraft را شکل می‌دهد"
-
+"LEARNING IN PUBLIC":"یادگیری در فضای عمومی","PRACTICE & DEVELOPMENT":"فعالیت و توسعه","QUESTIONS IN PROGRESS":"پرسش‌های در حال پیگیری","THE PERSON BEHIND SOROUSHTECHCRAFT":"فردی که SoroushTechCraft را شکل می‌دهد",
 "Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"ساخته‌شده با کنجکاوی، شواهد و توجه به جزئیات."
 };
 const titleFa={
