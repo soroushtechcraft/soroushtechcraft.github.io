@@ -234,6 +234,39 @@ document.querySelectorAll("[data-current-year]").forEach(e=>e.textContent=new Da
 /* Homepage motion: reveal on scroll and subtle pointer lighting */
 if(document.body.classList.contains("home-page")){
  const reduce=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ const globe=document.querySelector("[data-earth-globe] .globe-sphere");
+ if(globe&&!reduce&&window.matchMedia("(pointer:fine)").matches){
+  let raf=0,lastX=0,lastY=0,tiltX=0,tiltY=0,targetX=0,targetY=0,spinX=0,spinY=0,lastTime=0,inside=false;
+  const render=now=>{
+   const dt=Math.min((now-lastTime)/1000||0,0.032);lastTime=now;
+   const ease=1-Math.exp(-dt*8);
+   tiltX+=(targetX-tiltX)*ease;tiltY+=(targetY-tiltY)*ease;
+   if(!inside){spinX*=Math.exp(-dt*.72);spinY*=Math.exp(-dt*.72);}
+   const z=spinY*dt,x=spinX*dt;
+   globe.style.transform=`rotateX(${tiltX+x}deg) rotateY(${tiltY+z}deg)`;
+   if(inside||Math.abs(spinX)+Math.abs(spinY)>.8){raf=requestAnimationFrame(render);}
+   else{raf=0;globe.style.transform=`rotateX(0deg) rotateY(0deg)`;}
+  };
+  const start=()=>{if(!raf){lastTime=performance.now();raf=requestAnimationFrame(render);}};
+  const surface=globe.parentElement;
+  surface.addEventListener("pointerenter",()=>{inside=true;targetX=targetY=0;start();});
+  surface.addEventListener("pointermove",e=>{
+   const r=surface.getBoundingClientRect(),nx=(e.clientX-r.left)/r.width-.5,ny=(e.clientY-r.top)/r.height-.5;
+   const dx=e.clientX-lastX,dy=e.clientY-lastY;
+   if(lastX||lastY){targetY=Math.max(-20,Math.min(20,nx*34));targetX=Math.max(-18,Math.min(18,-ny*30));}
+   lastX=e.clientX;lastY=e.clientY;
+   if(inside){surface.dataset.pointerDirection=dx||dy?"moving":"";start();}
+  });
+  surface.addEventListener("pointerleave",()=>{
+   inside=false;targetX=targetY=0;
+   /* On exit, carry the globe in the opposite direction of the last pointer motion. */
+   const direction=surface.dataset.pointerDirection;
+   if(direction){spinY=Math.max(-1100,Math.min(1100,-(lastX?1:0)*720));spinX=Math.max(-520,Math.min(520,360));}
+   surface.dataset.pointerDirection="";
+   lastX=lastY=0;start();
+  });
+ }
+
  const glow=document.querySelector(".pointer-glow");
  if(!reduce&&glow&&window.matchMedia("(pointer:fine)").matches){
   window.addEventListener("pointermove",e=>{glow.style.left=e.clientX+"px";glow.style.top=e.clientY+"px";glow.style.opacity=".9"},{passive:true});
