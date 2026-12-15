@@ -1,30 +1,46 @@
-# SoroushTechCraft — Personal Portfolio
+# SoroushTechCraft — Personal Brand & Academy
 
-A hand-crafted personal portfolio for Soroush Soleimani, founder of SoroushTechCraft.
+Live: https://soroushtechcraft.github.io/
 
-**Live site:** https://soroushtechcraft.github.io/
+A bilingual English/Persian personal technology brand and learning platform for Soroush Soleimani.
 
-## Identity
+## Positioning
+Software Engineering · Artificial Intelligence · Cognitive Science
 
-The site presents a practical software-engineering profile and an evolving interest in artificial intelligence and cognitive science. It avoids unverified credentials and distinguishes active projects from exploratory research interests.
+The site combines a professional profile, engineering portfolio, transparent research-learning direction and structured Academy pathways.
 
-## Design
+## Architecture
+- Static multi-page website hosted by GitHub Pages.
+- HTML pages with shared CSS and vanilla JavaScript.
+- English/Persian language toggle with RTL/LTR support.
+- Dark/light theme toggle and responsive navigation.
+- No build step, framework dependency or server-side code.
+- Academy materials are published progressively; roadmap items are labelled.
 
-- Deep black and forest-green visual foundation
-- Emerald accents, restrained glow and subtle grain
-- Responsive editorial layout with custom SVG brand mark
-- English / Persian language toggle
-- Sections for profile, focus areas, selected open-source projects, research direction and contact
-- No UI framework or build step; GitHub Pages serves the static site directly
+## Sections
+Home, About, Journey, Expertise, Projects, Research, Academy, Knowledge Hub, Resources and Contact.
 
-## Edit
+## Project status policy
+Descriptions are based on public repository documentation. Status labels distinguish active development, MVP and early foundation. Roadmap features are not presented as implemented; research interests are not presented as completed publications.
 
-The website is a self-contained `index.html`. Update the copy and project links there. The language strings live in the `copy.en` and `copy.fa` objects near the end of the file.
+## Local preview
+```bash
+python -m http.server 8000
+```
+Open http://localhost:8000/.
+
+## Validation
+```bash
+python scripts/check_site.py
+```
+Checks HTML metadata, local links, anchors and sitemap targets.
+
+## Deployment
+GitHub Pages publishes the repository root from the main branch. Changes are checked on pull requests before merging.
 
 ## Links
-
 - GitHub: https://github.com/soroushtechcraft
 - LinkedIn: https://www.linkedin.com/in/soroushsoleimani/
-- SoroushTechCraft: https://soroushtechcraft.ir/
+- Separate WordPress site: https://soroushtechcraft.ir/
 
 © Soroush Soleimani — SoroushTechCraft
