@@ -5,6 +5,7 @@ const langBtn=document.querySelector("[data-lang-toggle]");
 const themeBtn=document.querySelector("[data-theme-toggle]");
 const menuBtn=document.querySelector("[data-menu-toggle]");
 const nav=document.querySelector(".navlinks");
+const originalTextNodes=new WeakMap();
 const translations={
 "Home":"خانه","About":"درباره من","Projects":"پروژه‌ها","Research":"پژوهش","Academy":"آکادمی","Knowledge":"دانش‌نامه","Journey":"مسیر من","Expertise":"حوزه‌های تخصصی","Resources":"منابع","Contact":"ارتباط","HOME":"خانه","ABOUT":"درباره من","PROJECTS":"پروژه‌ها","RESEARCH":"پژوهش","JOURNEY":"مسیر من","EXPERTISE":"حوزه‌های تخصصی","ACADEMY":"آکادمی","KNOWLEDGE":"دانش‌نامه","RESOURCES":"منابع","CONTACT":"ارتباط","NOT FOUND":"یافت نشد",
 "PERSONAL BRAND · ACADEMY":"برند شخصی · آکادمی","READ THE FULL STORY ↗":"روایت کامل من ↗","EXPLORE ↗":"مشاهده ↗","EXPLORE":"مشاهده","DETAILS ↗":"جزئیات ↗","REPOSITORY ↗":"مخزن گیت‌هاب ↗","GITHUB ↗":"گیت‌هاب ↗","LINKEDIN ↗":"لینکدین ↗","CONTACT":"ارتباط","ALL PROJECTS":"همه پروژه‌ها","All projects":"همه پروژه‌ها","Open GitHub repository ↗":"مشاهده مخزن در گیت‌هاب ↗","Get in touch ↗":"ارتباط با من ↗","Back to home ↗":"بازگشت به صفحه اصلی ↗","LEARNING RESOURCES ↗":"منابع یادگیری ↗","SOURCE OF TRUTH":"مرجع اصلی اطلاعات","Repository documentation":"مستندات مخزن","PROJECT PROFILE":"معرفی پروژه","LEARNING PATH":"مسیر یادگیری",
@@ -145,10 +146,11 @@ function translateTextNodes(v){
  while((n=walker.nextNode())){
   const p=n.parentElement;
   if(!p||p.closest("[data-en][data-fa]")||["SCRIPT","STYLE","CODE","PRE"].includes(p.tagName))continue;
-  const raw=n.nodeValue,trim=raw.trim();
+  if(!originalTextNodes.has(n))originalTextNodes.set(n,n.nodeValue);
+  const original=originalTextNodes.get(n),trim=original.trim();
   if(!trim)continue;
   const translated=translations[trim];
-  if(translated)n.nodeValue=raw.replace(trim,translated);
+  n.nodeValue=v==="fa"&&translated?original.replace(trim,translated):original;
  }
  document.querySelectorAll("[aria-label]").forEach(el=>{
   const value=el.getAttribute("aria-label");
