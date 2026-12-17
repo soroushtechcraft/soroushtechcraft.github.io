@@ -134,7 +134,7 @@ const translations={
 "Telegram bot foundation with URL validation, size-limited extraction, tests and temporary-file cleanup.":"زیرساخت ربات تلگرام با اعتبارسنجی نشانی، استخراج محدودشده از نظر حجم، آزمون و پاک‌سازی فایل‌های موقت.",
 "01 / BUILD":"۰۱ / ساختن","02 / REASON":"۰۲ / استدلال","03 / LEARN":"۰۳ / یادگیری","04 / SHARE":"۰۴ / اشتراک‌گذاری",
 "Python Documentation":"مستندات پایتون","GitHub Docs":"مستندات گیت‌هاب","MDN Web Docs":"مستندات MDN","NumPy":"NumPy","scikit-learn":"scikit-learn","PyTorch":"PyTorch","Crossref":"Crossref","DOAJ":"DOAJ","arXiv":"arXiv",
-"Built with curiosity, evidence and respect for details.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری",
+"Software engineering · AI · Technology.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری",
 "Explore public repositories, source code, issues and project documentation.":"مخازن عمومی، کد منبع، مسائل ثبت‌شده و مستندات پروژه‌ها را ببینید.",
 "Professional profile and networking.":"نمایه حرفه‌ای و ارتباطات کاری.","Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری"
 };
