@@ -136,7 +136,7 @@ const translations={
 "Python Documentation":"مستندات پایتون","GitHub Docs":"مستندات گیت‌هاب","MDN Web Docs":"مستندات MDN","NumPy":"NumPy","scikit-learn":"scikit-learn","PyTorch":"PyTorch","Crossref":"Crossref","DOAJ":"DOAJ","arXiv":"arXiv",
 "Software engineering · AI · Technology.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری",
 "Explore public repositories, source code, issues and project documentation.":"مخازن عمومی، کد منبع، مسائل ثبت‌شده و مستندات پروژه‌ها را ببینید.",
-"Professional profile and networking.":"نمایه حرفه‌ای و ارتباطات کاری.","Page not found.":"صفحه موردنظر پیدا نشد.","Built with curiosity, evidence and respect for details.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری"
+"Professional profile and networking.":"نمایه حرفه‌ای و ارتباطات کاری.","Page not found.":"صفحه موردنظر پیدا نشد.","Software engineering · AI · Technology.":"مهندسی نرم‌افزار · هوش مصنوعی · فناوری"
 };
 const titleFa={
 "Soroush Soleimani | Software Engineer, AI & Technology":"سروش سلیمانی | مهندسی نرم‌افزار، هوش مصنوعی و فناوری",
