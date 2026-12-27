@@ -207,3 +207,13 @@
 .founder-photo figcaption{padding:12px 5px 2px;color:var(--muted);font-size:12px;line-height:1.8}
 .founder-photo-layout h2{margin:.35em 0 .6em}
 @media(max-width:720px){.founder-photo-layout{grid-template-columns:1fr}.founder-photo{max-width:380px;width:100%;margin-inline:auto}}
+
+
+/* Typography system: Vazirmatn body + B Titr Persian headings */
+[dir="rtl"] body,[dir="rtl"] p,[dir="rtl"] li,[dir="rtl"] button,[dir="rtl"] input,[dir="rtl"] textarea{font-family:"Vazirmatn","DM Sans",sans-serif;line-height:2.05;word-spacing:.025em}
+[dir="rtl"] h1,[dir="rtl"] h2,[dir="rtl"] h3,[dir="rtl"] .gateway-copy h1,[dir="rtl"] .section-head h2,[dir="rtl"] .project-content h3{font-family:"B Titr","Vazirmatn",sans-serif;font-weight:400;letter-spacing:0;line-height:1.65}
+[dir="rtl"] p{margin-block:0 1.15em}
+[dir="rtl"] .lead{line-height:2.1}
+[dir="rtl"] .gateway-description{line-height:2}
+[dir="rtl"] .identity-name,[dir="rtl"] .brand,[dir="rtl"] .brandmark{letter-spacing:0}
+@media(max-width:680px){[dir="rtl"] h1{line-height:1.55}[dir="rtl"] h2{line-height:1.6}}
