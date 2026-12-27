@@ -218,3 +218,11 @@
 [dir="rtl"] .gateway-description{line-height:2}
 [dir="rtl"] .identity-name,[dir="rtl"] .brand,[dir="rtl"] .brandmark{letter-spacing:0}
 @media(max-width:680px){[dir="rtl"] h1{line-height:1.55}[dir="rtl"] h2{line-height:1.6}}
+
+
+/* Founder brand mark: intentional identity treatment, not a portrait placeholder. */
+.founder-mark{min-height:340px;aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:14px;overflow:hidden;background:radial-gradient(circle at 50% 42%,rgba(0,255,102,.17),transparent 48%),linear-gradient(145deg,#0c1b12,#050807)!important;border-color:rgba(0,255,102,.32)!important}
+.founder-mark .brandmark{display:grid;place-items:center;width:clamp(110px,14vw,180px);aspect-ratio:1;border:1px solid rgba(0,255,102,.45);border-radius:28px;color:#00ff66;font:900 clamp(42px,6vw,74px)/1 Arial,sans-serif;letter-spacing:-.06em;box-shadow:0 0 55px rgba(0,255,102,.12),inset 0 0 28px rgba(0,255,102,.08)}
+.founder-mark strong{font:800 12px/1.8 Arial,sans-serif;letter-spacing:2px;color:#c9f9d7;direction:ltr}
+.founder-mark p{margin:0;color:var(--muted);font-size:12px}
+@media(max-width:720px){.founder-mark{min-height:260px;max-width:100%}}
