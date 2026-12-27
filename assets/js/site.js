@@ -241,7 +241,7 @@ if(gateway&&!gateway.hidden){
   location.href="/?lang="+choice;
  }));
 }
-langBtn?.addEventListener("click",()=>lang(d.lang==="fa"?"en":d.lang==="ru"?"fa":"fa"));
+langBtn?.addEventListener("click",()=>lang(d.lang==="fa"?"en":d.lang==="en"?"ru":"fa"));
 
 let t="dark";try{t=localStorage.getItem("stc-theme")||"dark"}catch(e){}d.dataset.theme=t;
 themeBtn?.addEventListener("click",()=>{d.dataset.theme=d.dataset.theme==="dark"?"light":"dark";try{localStorage.setItem("stc-theme",d.dataset.theme)}catch(e){}});
