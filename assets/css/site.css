@@ -1,3 +1,4 @@
+@import url("https://v2.fontapi.ir/css/titr:400?d=swap");
 
 :root{color-scheme:dark;--bg:#050807;--bg2:#0a140e;--panel:#0d1911;--panel2:#112319;--line:rgba(160,205,170,.15);--text:#eaf3ec;--muted:#a0b1a5;--green:#00e887;--lime:#baff76;--max:1160px;font-family:"DM Sans","Vazirmatn",sans-serif}
 [data-theme=light]{color-scheme:light;--bg:#f4f8f4;--bg2:#eaf2eb;--panel:#fff;--panel2:#f0f7f1;--line:rgba(18,70,37,.16);--text:#14231a;--muted:#52665a;--green:#087a4b;--lime:#4a8d24}
