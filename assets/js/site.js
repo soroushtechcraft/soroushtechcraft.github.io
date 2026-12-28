@@ -209,11 +209,21 @@ function translateTextNodes(v){
   if(v==="en")for(const [en,fa] of Object.entries(map))if(value===fa)el.setAttribute("aria-label",en);
  });
  const title=document.querySelector("title");
- if(title){const original=title.dataset.enTitle||title.textContent;title.dataset.enTitle=original;title.textContent=v==="fa"?(titleFa[original]||original):original;}
+ if(title){
+  const original=title.dataset.enTitle||title.textContent;
+  title.dataset.enTitle=original;
+  title.textContent=v==="fa"?(title.dataset.faTitle||titleFa[original]||original):(v==="ru"?(title.dataset.ruTitle||original):original);
+ }
  const meta=document.querySelector('meta[name="description"]');
- if(meta){const original=meta.dataset.enDescription||meta.content;meta.dataset.enDescription=original;meta.content=v==="fa"?(descriptions[original]||original):original;}
+ if(meta){
+  const original=meta.dataset.enDescription||meta.content;meta.dataset.enDescription=original;
+  meta.content=v==="fa"?(descriptions[original]||original):(v==="ru"?(meta.dataset.ruDescription||original):original);
+ }
  const og=document.querySelector('meta[property="og:description"]');
- if(og){const original=og.dataset.enDescription||og.content;og.dataset.enDescription=original;og.content=v==="fa"?(descriptions[original]||original):original;}
+ if(og){
+  const original=og.dataset.enDescription||og.content;og.dataset.enDescription=original;
+  og.content=v==="fa"?(descriptions[original]||original):(v==="ru"?(og.dataset.ruDescription||original):original);
+ }
 }
 function lang(v){
  if(!["en","fa","ru"].includes(v))v="fa";
