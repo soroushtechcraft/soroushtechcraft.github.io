@@ -217,12 +217,12 @@ function translateTextNodes(v){
  const meta=document.querySelector('meta[name="description"]');
  if(meta){
   const original=meta.dataset.enDescription||meta.content;meta.dataset.enDescription=original;
-  meta.content=v==="fa"?(descriptions[original]||original):(v==="ru"?(meta.dataset.ruDescription||original):original);
+  meta.content=v==="fa"?(meta.dataset.faDescription||descriptions[original]||original):(v==="ru"?(meta.dataset.ruDescription||original):original);
  }
  const og=document.querySelector('meta[property="og:description"]');
  if(og){
   const original=og.dataset.enDescription||og.content;og.dataset.enDescription=original;
-  og.content=v==="fa"?(descriptions[original]||original):(v==="ru"?(og.dataset.ruDescription||original):original);
+  og.content=v==="fa"?(og.dataset.faDescription||descriptions[original]||original):(v==="ru"?(og.dataset.ruDescription||original):original);
  }
 }
 function lang(v){
